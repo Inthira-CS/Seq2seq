@@ -1,0 +1,33 @@
+# Create .gitignore file
+notepad .gitignore
+```
+
+**2. Add these lines to `.gitignore`:**
+```
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Output files
+outputs/
+*.png
+*.csv
+
+# IDE
+.vscode/
+*.cpython-*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
